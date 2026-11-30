@@ -70,8 +70,9 @@ The BYTE SPIne uses most of the 40-pin header of the Jetson Orin Nano. The Jetso
 does not use (two I2C buses, a UART with flow control, I2S and two GPIOs) are routed one-to-one to
 its $2{\times}10$ breakout header P3 (\spinedoc, section \emph{Breakout Header P3}).
 
-The BYTE Rib turns that header into ready-to-use sensor connectors. It is connected to P3 with a
-ribbon cable and provides:
+The BYTE Rib turns that header into ready-to-use sensor connectors. It is a shield: its input
+header P1 plugs directly into P3, on top of the SPIne, without any cable (the only ribbon cable is
+the one between the Jetson and P2 of the SPIne). It provides:
 \begin{itemize}[nosep]
     \item one JST PH connector per bus (two I2C, UART, I2S) carrying signals, \qty{3.3}{V} and GND;
     \item two 2-pin connectors for GPIO9 and GPIO12/PWM;
@@ -155,7 +156,7 @@ device CTS to \net{RTS} and device RTS to \net{CTS}.
 \required{the \qty{3.3}{V} on J2, J4 and J6 comes from P3 pin 1 of the SPIne and is limited to
 \qty{0.1}{A} by the Jetson \textbf{in total}. Supply larger loads separately.}
 
-\required{connect and disconnect the ribbon cable and the sensors \textbf{only with the robot switched
+\required{plug and unplug the Rib and the sensors \textbf{only with the robot switched
 off}.}
 
 \required{all signals are \qty{3.3}{V}. Do not connect \qty{5}{V} devices without a level
