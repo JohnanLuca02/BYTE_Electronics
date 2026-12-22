@@ -7,6 +7,7 @@
 	(title_block
 		(title "BYTE Power Scheme")
 		(date "2026-11-11")
+		(rev "2026-12-22")
 		(company "AI Team Robotics - EPFL")
 		(comment 1 "Author: Johnan Luca")
 		(comment 2 "Project: BARK")
@@ -5907,13 +5908,24 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 41.91) (xy 140.97 41.91)
+			(xy 111.76 41.91) (xy 116.84 41.91)
 		)
 		(stroke
-			(width 0)
+			(width 0.635)
 			(type default)
+			(color 255 11 2 1)
 		)
 		(uuid "1e13a903-6196-4563-8267-583c0e07fcda")
+	)
+	(wire
+		(pts
+			(xy 124.46 41.91) (xy 140.97 41.91)
+		)
+		(stroke
+			(width 0.635)
+			(type default)
+		)
+		(uuid "1e8dc4a6-6d61-45c5-ad04-cce17418bda0")
 	)
 	(wire
 		(pts
@@ -6591,7 +6603,7 @@
 			(xy 140.97 41.91) (xy 147.32 41.91)
 		)
 		(stroke
-			(width 0)
+			(width 0.635)
 			(type default)
 		)
 		(uuid "6f0808ba-1bb2-4b7d-8467-e83db567c7bf")
@@ -10564,7 +10576,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8f33bf46-cc08-4ffd-a356-8606521520eb")
-		(property "Reference" "F1"
+		(property "Reference" "F2"
 			(at 228.6 49.022 90)
 			(effects
 				(font
@@ -10616,7 +10628,7 @@
 		(instances
 			(project ""
 				(path "/c856c6b5-f022-44e8-a973-0606185d5af6"
-					(reference "F1")
+					(reference "F2")
 					(unit 1)
 				)
 			)
@@ -10703,6 +10715,73 @@
 			(project "BYTE_Power_Scheme"
 				(path "/c856c6b5-f022-44e8-a973-0606185d5af6"
 					(reference "M6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 120.65 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1ec061f-9a10-490f-8d2f-ba388daf8c43")
+		(property "Reference" "F1"
+			(at 120.396 36.322 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100A"
+			(at 120.396 38.862 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 43.688 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 120.65 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 120.65 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c292eabc-7ddb-4624-902d-269af8311bd7")
+		)
+		(pin "1"
+			(uuid "2e8ea0c1-bd64-4751-9ca0-ce53e3cf4978")
+		)
+		(instances
+			(project "BYTE_Power_Scheme"
+				(path "/c856c6b5-f022-44e8-a973-0606185d5af6"
+					(reference "F1")
 					(unit 1)
 				)
 			)
